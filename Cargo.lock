@@ -181,9 +181,9 @@ dependencies = [
 
 [[package]]
 name = "cel"
-version = "0.15.0"
+version = "0.15.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "044e21070125024b84c8058036de182400bd99212cab3faa4f19566f7733b6dc"
+checksum = "3ee00ca70a340fd46f1f92f1df34ccaf2991f9d33bd70cdebd0746b6ae5bf334"
 dependencies = [
  "antlr4rust 0.6.0",
  "base64",
@@ -199,9 +199,9 @@ dependencies = [
 
 [[package]]
 name = "cel"
-version = "0.16.0"
+version = "0.16.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "058e87eba1938be49be5785de8d2eff3004a70f8e8f9158b52b1177c93d6c869"
+checksum = "0d7008e7aec1c7ea461e0c670b9d2aaf8fc8049ab10de26647a2065c7c9c5446"
 dependencies = [
  "antlr4rust 0.6.0",
  "base64",
@@ -220,8 +220,8 @@ name = "cel-playground"
 version = "0.1.0"
 dependencies = [
  "cel 0.14.5",
- "cel 0.15.0",
- "cel 0.16.0",
+ "cel 0.15.1",
+ "cel 0.16.1",
  "chrono",
  "serde_json",
 ]
